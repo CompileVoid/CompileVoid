@@ -9,7 +9,7 @@
 
 ### About Me
 
-- 🔭 Working with **C++** in the backend / high-load domain
+- 🔭 Working with **C++**
 - 🌱 Focused on multithreading, memory safety, and reliable CI/CD pipelines
 - ⚙️ Comfortable across the full build chain: CMake, vcpkg, GoogleTest/GoogleMock, ASan/UBSan, GitHub Actions
 - 💬 Open to backend / systems programming opportunities
