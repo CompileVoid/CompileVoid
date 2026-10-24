@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm CompileVoid</h1>
-<h3 align="center">Backend / High-Load C++ Developer</h3>
+<h3 align="center">C++ Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00599C&center=true&vCenter=true&width=560&lines=Building+reliable+C%2B%2B+systems;Multithreading+%7C+Memory+Safety+%7C+CI%2FCD;Always+shipping+with+tests+%26+sanitizers" alt="Typing SVG" />
