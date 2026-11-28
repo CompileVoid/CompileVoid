@@ -12,7 +12,7 @@
 - 🔭 Working with **C++**
 - 🌱 Focused on multithreading, memory safety, and reliable CI/CD pipelines
 - ⚙️ Comfortable across the full build chain: CMake, vcpkg, GoogleTest/GoogleMock, ASan/UBSan, GitHub Actions
-- 💬 Open to backend / systems programming opportunities
+- 💬 Open to Qt/C++ Developer opportunities
 - 📫 Reach me via Telegram or Email below
 
 ---
@@ -29,6 +29,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/CLion-000000?style=for-the-badge&logo=clion&logoColor=white" alt="CLion"/>
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="QT"/>
 </p>
 
 ---
